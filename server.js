@@ -237,7 +237,7 @@ wss.on("connection", (ws) => {
 });
 
 // Define server host and port
-const HOST = "192.168.55.85";
+const HOST = "0.0.0.0";
 const PORT = 8080;
 
 // Start the server
